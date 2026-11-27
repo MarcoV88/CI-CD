@@ -24,4 +24,5 @@ function createService(repository) {
     },
   };
 }
+const sinUsar = 42;
 module.exports = { validateTitle, createService };
