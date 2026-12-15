@@ -16,9 +16,7 @@ function createApp(repository) {
   app.get('/version', (req, res) =>
     res.json({
       sha:
-        (process.env.GIT_SHA && process.env.GIT_SHA !== 'local'
-          ? process.env.GIT_SHA
-          : null) ||
+        (process.env.GIT_SHA && process.env.GIT_SHA !== 'local' ? process.env.GIT_SHA : null) ||
         process.env.RENDER_GIT_COMMIT ||
         'local',
     }),
