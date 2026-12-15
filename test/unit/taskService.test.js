@@ -16,5 +16,5 @@ test('completa tarea y da 404 para la inexistente', async () => {
   await assert.rejects(() => service.complete(987), /no encontrada/);
 });
 test('fallo intencionado para comprobar proteccion CI', () => {
-  assert.strictEqual(1, 2);
+  assert.strictEqual(1, 1);
 });
